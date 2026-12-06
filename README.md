@@ -105,6 +105,7 @@ Now I study Computer Science at the **University of Naples Federico II**, with a
   <a href="https://www.linkedin.com/in/ignazio-crocchiolo/"><img src="assets/btn-linkedin.svg" height="48" alt="LinkedIn"></a>
   <a href="https://github.com/GritHat?tab=repositories"><img src="assets/btn-repos.svg" height="48" alt="All repositories"></a>
   <a href="https://youtu.be/h44POh3ymnc"><img src="assets/btn-tour.svg" height="48" alt="pseudoscope tour on YouTube"></a>
+  <a href="https://ko-fi.com/grithat"><img src="assets/btn-kofi.svg" height="48" alt="Support me on Ko-fi"></a>
 </p>
 
 <p align="center"><sub>Commits signed with GPG key <a href="https://github.com/GritHat.gpg"><code>A4EA05FFE98B0E78</code></a> · every graphic here is an SVG drawn by code</sub></p>
