@@ -102,7 +102,7 @@ Now I study Computer Science at the **University of Naples Federico II**, with a
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ignazio-crocchiolo-958158238/"><img src="assets/btn-linkedin.svg" height="48" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/ignazio-crocchiolo/"><img src="assets/btn-linkedin.svg" height="48" alt="LinkedIn"></a>
   <a href="https://github.com/GritHat?tab=repositories"><img src="assets/btn-repos.svg" height="48" alt="All repositories"></a>
   <a href="https://youtu.be/h44POh3ymnc"><img src="assets/btn-tour.svg" height="48" alt="pseudoscope tour on YouTube"></a>
 </p>
