@@ -14,6 +14,8 @@
 
 <p align="center">
 <picture>
+  <source media="(min-width: 601px) and (prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/hero-mobile-light.svg">
   <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
   <img src="assets/hero.svg" width="100%" alt="IGNAZIO CROCCHIOLO — a neon sunrise behind Vesuvius over the Gulf of Naples. I spent ten years writing programs. Now I study what happens when machines write them.">
 </picture>
@@ -26,6 +28,8 @@
 </picture>
 
 <picture>
+  <source media="(min-width: 601px) and (prefers-color-scheme: light)" srcset="assets/emblem-light.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/emblem-mobile-light.svg">
   <source media="(max-width: 600px)" srcset="assets/emblem-mobile.svg">
   <img src="assets/emblem.svg" align="right" width="36%" alt="Writing programs since 2014 — now studying how machines write them">
 </picture>
@@ -45,12 +49,12 @@ Now I study Computer Science at the **University of Naples Federico II**, with a
 </picture>
 
 <p align="center">
-  <a href="https://github.com/GritHat/pseudoscope"><picture><source media="(max-width: 600px)" srcset="assets/card-pseudoscope-mobile.svg"><img src="assets/card-pseudoscope.svg" width="49%" alt="pseudoscope — runs pseudocode step by step, forwards and backwards; translates it to 7 languages"></picture></a>
-  <a href="https://github.com/GritHat/hoplab"><picture><source media="(max-width: 600px)" srcset="assets/card-hoplab-mobile.svg"><img src="assets/card-hoplab.svg" width="49%" alt="hoplab — a network laboratory in your terminal: byte-exact packets, from ARP to Raft"></picture></a>
-  <a href="https://github.com/GritHat/littlebit-runtime"><picture><source media="(max-width: 600px)" srcset="assets/card-littlebit-runtime-mobile.svg"><img src="assets/card-littlebit-runtime.svg" width="49%" alt="littlebit-runtime — LLMs below one bit per weight, on PCs, phones and a watch"></picture></a>
-  <a href="https://github.com/GritHat/GoldenGarden"><picture><source media="(max-width: 600px)" srcset="assets/card-goldengarden-mobile.svg"><img src="assets/card-goldengarden.svg" width="49%" alt="GoldenGarden — winner of the Long Life Hack challenge, Beautiful Hack Roma 2026"></picture></a>
-  <a href="https://github.com/GritHat/swarmer"><picture><source media="(max-width: 600px)" srcset="assets/card-swarmer-mobile.svg"><img src="assets/card-swarmer.svg" width="49%" alt="swarmer — a swarm of specialist agents for coding agents"></picture></a>
-  <a href="https://github.com/GritHat/Movi"><picture><source media="(max-width: 600px)" srcset="assets/card-movi-mobile.svg"><img src="assets/card-movi.svg" width="49%" alt="MoVi — perception that declares what it has not observed"></picture></a>
+  <a href="https://github.com/GritHat/pseudoscope"><picture><source media="(min-width: 601px) and (prefers-color-scheme: light)" srcset="assets/card-pseudoscope-light.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/card-pseudoscope-mobile-light.svg"><source media="(max-width: 600px)" srcset="assets/card-pseudoscope-mobile.svg"><img src="assets/card-pseudoscope.svg" width="49%" alt="pseudoscope — runs pseudocode step by step, forwards and backwards; translates it to 7 languages"></picture></a>
+  <a href="https://github.com/GritHat/hoplab"><picture><source media="(min-width: 601px) and (prefers-color-scheme: light)" srcset="assets/card-hoplab-light.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/card-hoplab-mobile-light.svg"><source media="(max-width: 600px)" srcset="assets/card-hoplab-mobile.svg"><img src="assets/card-hoplab.svg" width="49%" alt="hoplab — a network laboratory in your terminal: byte-exact packets, from ARP to Raft"></picture></a>
+  <a href="https://github.com/GritHat/littlebit-runtime"><picture><source media="(min-width: 601px) and (prefers-color-scheme: light)" srcset="assets/card-littlebit-runtime-light.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/card-littlebit-runtime-mobile-light.svg"><source media="(max-width: 600px)" srcset="assets/card-littlebit-runtime-mobile.svg"><img src="assets/card-littlebit-runtime.svg" width="49%" alt="littlebit-runtime — LLMs below one bit per weight, on PCs, phones and a watch"></picture></a>
+  <a href="https://github.com/GritHat/GoldenGarden"><picture><source media="(min-width: 601px) and (prefers-color-scheme: light)" srcset="assets/card-goldengarden-light.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/card-goldengarden-mobile-light.svg"><source media="(max-width: 600px)" srcset="assets/card-goldengarden-mobile.svg"><img src="assets/card-goldengarden.svg" width="49%" alt="GoldenGarden — winner of the Long Life Hack challenge, Beautiful Hack Roma 2026"></picture></a>
+  <a href="https://github.com/GritHat/swarmer"><picture><source media="(min-width: 601px) and (prefers-color-scheme: light)" srcset="assets/card-swarmer-light.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/card-swarmer-mobile-light.svg"><source media="(max-width: 600px)" srcset="assets/card-swarmer-mobile.svg"><img src="assets/card-swarmer.svg" width="49%" alt="swarmer — a swarm of specialist agents for coding agents"></picture></a>
+  <a href="https://github.com/GritHat/Movi"><picture><source media="(min-width: 601px) and (prefers-color-scheme: light)" srcset="assets/card-movi-light.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/card-movi-mobile-light.svg"><source media="(max-width: 600px)" srcset="assets/card-movi-mobile.svg"><img src="assets/card-movi.svg" width="49%" alt="MoVi — perception that declares what it has not observed"></picture></a>
 </p>
 
 <details open>
@@ -76,6 +80,8 @@ Now I study Computer Science at the **University of Naples Federico II**, with a
 
 <p align="center">
 <picture>
+  <source media="(min-width: 601px) and (prefers-color-scheme: light)" srcset="assets/journey-light.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/journey-mobile-light.svg">
   <source media="(max-width: 600px)" srcset="assets/journey-mobile.svg">
   <img src="assets/journey.svg" width="100%" alt="A neon metro line from Rome to Naples. Rome, 2014–2024: web and e-commerce developer (2014), MMORPG server and game engine (2018), C/C++ core of a backend platform (2021). Naples: back to university, Computer Science at Federico II (2024); formal languages × LLMs and a hackathon win (2026); next stop to be decided.">
 </picture>
@@ -89,6 +95,8 @@ Now I study Computer Science at the **University of Naples Federico II**, with a
 
 <p align="center">
 <picture>
+  <source media="(min-width: 601px) and (prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/stack-mobile-light.svg">
   <source media="(max-width: 600px)" srcset="assets/stack-mobile.svg">
   <img src="assets/stack.svg" width="100%" alt="Languages: C, C++, Rust, Python, TypeScript, JavaScript, Java, SQL, Lua, PHP, Bash. ML systems: PyTorch, Hugging Face Transformers, llama.cpp and GGUF, constrained decoding. Theory: context-free grammars, automata, CYK and Earley, transpilation. Systems: Linux, FreeBSD, networking and IPC, CMake, Cargo, Make. Craft: pytest, differential testing, sanitizers, fuzzing, GDB, Git, GitHub Actions.">
 </picture>
@@ -96,16 +104,18 @@ Now I study Computer Science at the **University of Naples Federico II**, with a
 
 <p align="center">
 <picture>
+  <source media="(min-width: 601px) and (prefers-color-scheme: light)" srcset="assets/footer-light.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/footer-mobile-light.svg">
   <source media="(max-width: 600px)" srcset="assets/footer-mobile.svg">
   <img src="assets/footer.svg" width="100%" alt="grazie for stopping by — a presto! Naples at night under Vesuvius; the city skyline is my GitHub activity, one building per week from December 2025 to December 2026.">
 </picture>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ignazio-crocchiolo/"><img src="assets/btn-linkedin.svg" height="48" alt="LinkedIn"></a>
-  <a href="https://github.com/GritHat?tab=repositories"><img src="assets/btn-repos.svg" height="48" alt="All repositories"></a>
-  <a href="https://youtu.be/h44POh3ymnc"><img src="assets/btn-tour.svg" height="48" alt="pseudoscope tour on YouTube"></a>
-  <a href="https://ko-fi.com/grithat"><img src="assets/btn-kofi.svg" height="48" alt="Support me on Ko-fi"></a>
+  <a href="https://www.linkedin.com/in/ignazio-crocchiolo/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-linkedin-light.svg"><img src="assets/btn-linkedin.svg" height="48" alt="LinkedIn"></picture></a>
+  <a href="https://github.com/GritHat?tab=repositories"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-repos-light.svg"><img src="assets/btn-repos.svg" height="48" alt="All repositories"></picture></a>
+  <a href="https://youtu.be/h44POh3ymnc"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-tour-light.svg"><img src="assets/btn-tour.svg" height="48" alt="pseudoscope tour on YouTube"></picture></a>
+  <a href="https://ko-fi.com/grithat"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-kofi-light.svg"><img src="assets/btn-kofi.svg" height="48" alt="Support me on Ko-fi"></picture></a>
 </p>
 
 <p align="center"><sub>Commits signed with GPG key <a href="https://github.com/GritHat.gpg"><code>A4EA05FFE98B0E78</code></a> · every graphic here is an SVG drawn by code</sub></p>
