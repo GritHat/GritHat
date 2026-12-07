@@ -117,7 +117,7 @@ Now I study Computer Science at the **University of Naples Federico II**, with a
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ignazio-crocchiolo/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-linkedin-light.svg"><img src="assets/btn-linkedin.svg" height="48" alt="LinkedIn"></picture></a>
-  <a href="https://github.com/GritHat?tab=repositories"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-repos-light.svg"><img src="assets/btn-repos.svg" height="48" alt="All repositories"></picture></a>
+  <a href="https://github.com/GritHat?tab=repositories&amp;type=source"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-repos-light.svg"><img src="assets/btn-repos.svg" height="48" alt="All repositories"></picture></a>
   <a href="https://youtu.be/h44POh3ymnc"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-tour-light.svg"><img src="assets/btn-tour.svg" height="48" alt="pseudoscope tour on YouTube"></picture></a>
   <a href="https://ko-fi.com/grithat"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-kofi-light.svg"><img src="assets/btn-kofi.svg" height="48" alt="Support me on Ko-fi"></picture></a>
 </p>
